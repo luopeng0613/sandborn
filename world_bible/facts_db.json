@@ -1,0 +1,792 @@
+{
+  "meta": {
+    "version": "1.3",
+    "description": "结构化事实数据库 - 记录关键伏笔、物品归属、人物状态等可查询数据",
+    "last_updated": "第三卷章节规划完成（全书规划完毕）"
+  },
+  "foreshadowing": [
+    {
+      "id": "F001",
+      "description": "阿里修收音机时指尖出现微弱蓝色静电弧光",
+      "planted_chapter": "v1_ch01",
+      "planned_payoff_chapter": "v1_ch03, v1_ch12",
+      "status": "planted",
+      "notes": "灵气感应的原始征兆，第一次出现"
+    },
+    {
+      "id": "F002",
+      "description": "父亲提到'沙漠深处的老故事'——有人在绝境中听到沙子说话",
+      "planted_chapter": "v1_ch01",
+      "planned_payoff_chapter": "v1_ch06, v1_ch12",
+      "status": "planted",
+      "notes": "灵气传说暗线"
+    },
+    {
+      "id": "F003",
+      "description": "阿里对光线异常敏感，能看清极远处的天际闪光",
+      "planted_chapter": "v1_ch01",
+      "planned_payoff_chapter": "v1_ch11, v1_ch12",
+      "status": "planted",
+      "notes": "超常感知伏笔"
+    },
+    {
+      "id": "F004",
+      "description": "联军目标清单最后一页，难民营被标注为'可能的指挥节点'",
+      "planted_chapter": "v1_ch02",
+      "planned_payoff_chapter": "v1_ch10",
+      "status": "planted",
+      "notes": "误炸核心伏笔"
+    },
+    {
+      "id": "F005",
+      "description": "Stone副官提到卫星侦测到伊朗境内'异常电磁信号源'，不匹配已知设备",
+      "planted_chapter": "v1_ch02",
+      "planned_payoff_chapter": "v1_ch05, v1_ch07, v1_ch08, v1_ch12",
+      "status": "planted",
+      "notes": "灵气暗涌的技术征兆，三方交叉验证线"
+    },
+    {
+      "id": "F006",
+      "description": "阿里救人时碎石表面闪过蓝色微光",
+      "planted_chapter": "v1_ch03",
+      "planned_payoff_chapter": "v1_ch12",
+      "status": "planted",
+      "notes": "灵气二次征兆，比F001更明显"
+    },
+    {
+      "id": "F007",
+      "description": "F-35飞行员在伊朗西部山区上空遭遇仪表短暂异常",
+      "planted_chapter": "v1_ch04",
+      "planned_payoff_chapter": "v2（黄沙领域）",
+      "status": "planted",
+      "notes": "灵气对精密电子设备的微弱干扰"
+    },
+    {
+      "id": "F008",
+      "description": "俄方'红色档案馆'——冷战时期超自然研究项目",
+      "planted_chapter": "v1_ch05",
+      "planned_payoff_chapter": "v2（契约巫师登场）",
+      "status": "planted",
+      "notes": "第二卷俄方暗线种子"
+    },
+    {
+      "id": "F009",
+      "description": "俄方卫星也检测到'非电磁能量信号'，与美方F005相互印证",
+      "planted_chapter": "v1_ch05",
+      "planned_payoff_chapter": "v1_ch12",
+      "status": "planted",
+      "notes": "三方交叉验证"
+    },
+    {
+      "id": "F010",
+      "description": "阿里赤脚踩沙地时感到脚下沙子脉动如心跳",
+      "planted_chapter": "v1_ch06",
+      "planned_payoff_chapter": "v1_ch09, v1_ch12",
+      "status": "planted",
+      "notes": "灵气第三次征兆——大地回应"
+    },
+    {
+      "id": "F011",
+      "description": "清真寺改建难民营的位置",
+      "planted_chapter": "v1_ch06",
+      "planned_payoff_chapter": "v1_ch11",
+      "status": "planted",
+      "notes": "误炸目标位置确认"
+    },
+    {
+      "id": "F012",
+      "description": "异常信号源移动轨迹与难民路线高度重合",
+      "planted_chapter": "v1_ch07",
+      "planned_payoff_chapter": "v1_ch10",
+      "status": "planted",
+      "notes": "联军无意中追踪阿里"
+    },
+    {
+      "id": "F013",
+      "description": "中方'昆仑预案'启动",
+      "planted_chapter": "v1_ch08",
+      "planned_payoff_chapter": "v2（灵气物贸网络）",
+      "status": "planted",
+      "notes": "中方超常规研究项目"
+    },
+    {
+      "id": "F014",
+      "description": "中科院量子纠缠实验探测到来自中东的'非电磁扰动'",
+      "planted_chapter": "v1_ch08",
+      "planned_payoff_chapter": "v1_ch12",
+      "status": "planted",
+      "notes": "科学界对灵气的第一次技术察觉"
+    },
+    {
+      "id": "F015",
+      "description": "沙子自动排列成复杂阿拉伯几何纹样",
+      "planted_chapter": "v1_ch09",
+      "planned_payoff_chapter": "v1_ch12",
+      "status": "planted",
+      "notes": "灵气的'自然语言'"
+    },
+    {
+      "id": "F016",
+      "description": "哈桑讲述'火的本质被改变'——易卜拉欣的故事",
+      "planted_chapter": "v1_ch09",
+      "planned_payoff_chapter": "v1_ch11, v1_ch12",
+      "status": "planted",
+      "notes": "直接暗示灵气核心原理，哈桑死后成为遗言"
+    },
+    {
+      "id": "F017",
+      "description": "萨拉的角色建立——年轻女医生",
+      "planted_chapter": "v1_ch09",
+      "planned_payoff_chapter": "v2（灵能卫队核心成员）",
+      "status": "planted",
+      "notes": "第二卷关键角色种子"
+    },
+    {
+      "id": "F018",
+      "description": "阿里在轰炸前感应到危险——细胞级别的预警",
+      "planted_chapter": "v1_ch11",
+      "planned_payoff_chapter": "v1_ch12",
+      "status": "planted",
+      "notes": "灵气'感应'级能力首次实战"
+    },
+    {
+      "id": "F019",
+      "description": "阿里觉醒时说出的那个'词'——未知语言",
+      "planted_chapter": "v1_ch12",
+      "planned_payoff_chapter": "v3（大统一律令）",
+      "status": "resolved",
+      "notes": "全书核心悬念，贯穿三卷 → v3_ch39 揭晓：那个词是灵气的源代码，大统一律令的触发语"
+    },
+    {
+      "id": "F020",
+      "description": "觉醒时伤口未愈合——灵气不是万能药",
+      "planted_chapter": "v1_ch12",
+      "planned_payoff_chapter": "v2（战斗规则）",
+      "status": "planted",
+      "notes": "确立灵气限制，防止主角无敌"
+    },
+    {
+      "id": "F021",
+      "description": "法蒂玛生死未卜",
+      "planted_chapter": "v2_ch13",
+      "planned_payoff_chapter": "v2全卷悬念",
+      "status": "resolved",
+      "notes": "长线悬念 → v3_ch38 法蒂玛在灵气脉冲中恢复记忆，v3_ch40 回到阿里身边"
+    },
+    {
+      "id": "F022",
+      "description": "卡里姆（前革命卫队中士）——灵能卫队军事骨干",
+      "planted_chapter": "v2_ch13",
+      "planned_payoff_chapter": "v2_ch17",
+      "status": "planted",
+      "notes": "军事指挥核心"
+    },
+    {
+      "id": "F023",
+      "description": "岩壁上几何纹样——洞穴与古波斯遗迹共鸣",
+      "planted_chapter": "v2_ch13",
+      "planned_payoff_chapter": "v2_ch15",
+      "status": "planted",
+      "notes": "古代灵气修行地"
+    },
+    {
+      "id": "F024",
+      "description": "SPECTER小组——联军对抗灵气专门机构",
+      "planted_chapter": "v2_ch14",
+      "planned_payoff_chapter": "v2_ch19, v2_ch25",
+      "status": "planted",
+      "notes": "贯穿第二三卷"
+    },
+    {
+      "id": "F025",
+      "description": "4700°C人形热源——灵气觉醒的物理痕迹",
+      "planted_chapter": "v2_ch14",
+      "planned_payoff_chapter": "v2_ch19",
+      "status": "planted",
+      "notes": "可测量证据"
+    },
+    {
+      "id": "F026",
+      "description": "萨拉的'物理量偏移'假说",
+      "planted_chapter": "v2_ch15",
+      "planned_payoff_chapter": "v2_ch23",
+      "status": "planted",
+      "notes": "灵气科学化描述"
+    },
+    {
+      "id": "F027",
+      "description": "古波斯楔形文字遗迹——洞穴是古代修行地",
+      "planted_chapter": "v2_ch15",
+      "planned_payoff_chapter": "v2_ch17, v2_ch23",
+      "status": "planted",
+      "notes": "灵气教程"
+    },
+    {
+      "id": "F028",
+      "description": "灵气可精确定位体内异物——军事应用启示",
+      "planted_chapter": "v2_ch15",
+      "planned_payoff_chapter": "v2_ch18",
+      "status": "planted",
+      "notes": "弹道感知前身"
+    },
+    {
+      "id": "F029",
+      "description": "苏联极光计划——人工开启灵气的失败尝试",
+      "planted_chapter": "v2_ch16",
+      "planned_payoff_chapter": "v2_ch22",
+      "status": "planted",
+      "notes": "灵气不可工业化复制"
+    },
+    {
+      "id": "F030",
+      "description": "伊万诺娃的感知延伸能力",
+      "planted_chapter": "v2_ch16",
+      "planned_payoff_chapter": "v2_ch22",
+      "status": "planted",
+      "notes": "阿里与俄方的桥梁"
+    },
+    {
+      "id": "F031",
+      "description": "'那扇门主动选中了他'——灵气觉醒非人为可控",
+      "planted_chapter": "v2_ch16",
+      "planned_payoff_chapter": "v2_ch30",
+      "status": "planted",
+      "notes": "觉醒本质暗示"
+    },
+    {
+      "id": "F032",
+      "description": "极光计划2名失踪'成功品'",
+      "planted_chapter": "v2_ch16",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "第三卷角色留线 → v3_ch34 其中一名被以色列找到并用于等离子蜂群灵气感应模块研发（人体实验）"
+    },
+    {
+      "id": "F033",
+      "description": "灵气传导限制——阿里是电池非神",
+      "planted_chapter": "v2_ch17",
+      "planned_payoff_chapter": "v2_ch21",
+      "status": "planted",
+      "notes": "过度消耗危险"
+    },
+    {
+      "id": "F034",
+      "description": "12人卫队名单",
+      "planted_chapter": "v2_ch17",
+      "planned_payoff_chapter": "v2_ch25",
+      "status": "planted",
+      "notes": "战损情感基础"
+    },
+    {
+      "id": "F035",
+      "description": "加持子弹击穿防弹钢板",
+      "planted_chapter": "v2_ch18",
+      "planned_payoff_chapter": "v2_ch19",
+      "status": "planted",
+      "notes": "SPECTER震动"
+    },
+    {
+      "id": "F036",
+      "description": "阿里昏迷12小时——透支代价标尺",
+      "planted_chapter": "v2_ch18",
+      "planned_payoff_chapter": "v2_ch21",
+      "status": "planted",
+      "notes": "累积效应"
+    },
+    {
+      "id": "F037",
+      "description": "Veil Protocol——美方锁定物理常数装置",
+      "planted_chapter": "v2_ch19",
+      "planned_payoff_chapter": "v2_ch25",
+      "status": "planted",
+      "notes": "第二卷后期投入战场"
+    },
+    {
+      "id": "F038",
+      "description": "'铁穹之上'——以方项目",
+      "planted_chapter": "v2_ch19",
+      "planned_payoff_chapter": "v2_ch30, v3",
+      "status": "resolved",
+      "notes": "第三卷等离子蜂群前身 → v3_ch34 铁穹之上正式变为等离子蜂群实战武器"
+    },
+    {
+      "id": "F039",
+      "description": "电磁耦合常数微调0.03%",
+      "planted_chapter": "v2_ch19",
+      "planned_payoff_chapter": "v2_ch23",
+      "status": "planted",
+      "notes": "敌方对灵气的科学理解"
+    },
+    {
+      "id": "F040",
+      "description": "祝融'高维投影'理论",
+      "planted_chapter": "v2_ch20",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "第三卷维度升级理论基础 → v3_ch37/v3_ch39 阿里主观验证高维投影理论，律令让所有人触碰高维底层"
+    },
+    {
+      "id": "F041",
+      "description": "量子灵气探测器",
+      "planted_chapter": "v2_ch20",
+      "planned_payoff_chapter": "v2_ch24",
+      "status": "planted",
+      "notes": "灵能通信技术基础"
+    },
+    {
+      "id": "F042",
+      "description": "中方联络小队赴伊朗",
+      "planted_chapter": "v2_ch20",
+      "planned_payoff_chapter": "v2_ch24",
+      "status": "planted",
+      "notes": "接触任务"
+    },
+    {
+      "id": "F043",
+      "description": "灵气残留觉醒效应",
+      "planted_chapter": "v2_ch21",
+      "planned_payoff_chapter": "v2_ch30",
+      "status": "planted",
+      "notes": "卫队自主成长"
+    },
+    {
+      "id": "F044",
+      "description": "阿里透支症状——持续恶化",
+      "planted_chapter": "v2_ch21",
+      "planned_payoff_chapter": "v2_ch25",
+      "status": "planted",
+      "notes": "致命弱点"
+    },
+    {
+      "id": "F045",
+      "description": "灵气传导对伊万诺娃极端响应",
+      "planted_chapter": "v2_ch22",
+      "planned_payoff_chapter": "v2_ch23",
+      "status": "planted",
+      "notes": "极光计划触碰过真实"
+    },
+    {
+      "id": "F046",
+      "description": "伊万诺娃双面间谍角色",
+      "planted_chapter": "v2_ch22",
+      "planned_payoff_chapter": "v2_ch27, v3",
+      "status": "resolved",
+      "notes": "关键时刻选择 → v3_ch36 伊万诺娃选择公开冬眠者协议并拆除核弹，失去左眼"
+    },
+    {
+      "id": "F047",
+      "description": "古波斯'代价(Baha)'警告",
+      "planted_chapter": "v2_ch23",
+      "planned_payoff_chapter": "v2_ch26",
+      "status": "resolved",
+      "notes": "低语者消失之因 → v3_ch39 阿里成为最后完成遗忘轮回的低语者"
+    },
+    {
+      "id": "F048",
+      "description": "阿里大脑'重新布线'",
+      "planted_chapter": "v2_ch23",
+      "planned_payoff_chapter": "v2_ch29",
+      "status": "planted",
+      "notes": "可能不可逆"
+    },
+    {
+      "id": "F049",
+      "description": "光线弯曲隐形领域——黄沙领域预演",
+      "planted_chapter": "v2_ch23",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "planted",
+      "notes": "战场级放大"
+    },
+    {
+      "id": "F050",
+      "description": "灵能通信网络——联军电子遮断无效",
+      "planted_chapter": "v2_ch24",
+      "planned_payoff_chapter": "v2_ch27",
+      "status": "planted",
+      "notes": "战略通信"
+    },
+    {
+      "id": "F051",
+      "description": "阿里要求Veil Protocol情报",
+      "planted_chapter": "v2_ch24",
+      "planned_payoff_chapter": "v2_ch27",
+      "status": "planted",
+      "notes": "中方间谍暗线"
+    },
+    {
+      "id": "F052",
+      "description": "Veil Protocol弱点——200米/高能耗/低机动",
+      "planted_chapter": "v2_ch25",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "planted",
+      "notes": "可被领域克制"
+    },
+    {
+      "id": "F053",
+      "description": "被俘卫队成员——泄密风险",
+      "planted_chapter": "v2_ch25",
+      "planned_payoff_chapter": "v2_ch27",
+      "status": "planted",
+      "notes": "洞穴方位暴露"
+    },
+    {
+      "id": "F054",
+      "description": "Stone'能被关掉就能被打败'误判",
+      "planted_chapter": "v2_ch25",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "planted",
+      "notes": "Lv3超出Veil设计范围"
+    },
+    {
+      "id": "F055",
+      "description": "代价本质——灵气以个人之物为货币",
+      "planted_chapter": "v2_ch26",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "resolved",
+      "notes": "不可逆牺牲 → v3_ch39 代价体系终极兑现：全部个人记忆"
+    },
+    {
+      "id": "F056",
+      "description": "阿里选择牺牲特定记忆",
+      "planted_chapter": "v2_ch26",
+      "planned_payoff_chapter": "v2_ch28, v2_ch29",
+      "status": "planted",
+      "notes": "嗅觉记忆库"
+    },
+    {
+      "id": "F057",
+      "description": "Veil 0.8秒衰减窗口",
+      "planted_chapter": "v2_ch27",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "planted",
+      "notes": "核心战术支点"
+    },
+    {
+      "id": "F058",
+      "description": "俄方考虑极端手段",
+      "planted_chapter": "v2_ch27",
+      "planned_payoff_chapter": "v2_ch30",
+      "status": "resolved",
+      "notes": "战术核弹 → v3_ch36 冬眠者协议被激活但被伊万诺娃拆除"
+    },
+    {
+      "id": "F059",
+      "description": "被俘成员透露洞穴方位",
+      "planted_chapter": "v2_ch27",
+      "planned_payoff_chapter": "v2_ch28",
+      "status": "planted",
+      "notes": "撤离紧迫性"
+    },
+    {
+      "id": "F060",
+      "description": "物理常数震荡——灵气与科技碰撞副产物",
+      "planted_chapter": "v2_ch28",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "可能被武器化 → v3_ch35 维度折叠光在真言护盾抵御钨棒时出现"
+    },
+    {
+      "id": "F061",
+      "description": "阿里失去烤馕味道记忆——代价兑现",
+      "planted_chapter": "v2_ch28",
+      "planned_payoff_chapter": "v2_ch29",
+      "status": "planted",
+      "notes": "不可逆"
+    },
+    {
+      "id": "F062",
+      "description": "'上帝之杖'进入国安会议程",
+      "planted_chapter": "v2_ch29",
+      "planned_payoff_chapter": "v2_ch30, v3",
+      "status": "resolved",
+      "notes": "第三卷核心武器 → v3_ch32/v3_ch35 两次发射，第二根被真言护盾化解"
+    },
+    {
+      "id": "F063",
+      "description": "普朗克常数偏移精确数据",
+      "planted_chapter": "v2_ch29",
+      "planned_payoff_chapter": "v3",
+      "status": "planted",
+      "notes": "更强Veil数据基础"
+    },
+    {
+      "id": "F064",
+      "description": "阿里失去嗅觉记忆库——代价超预期",
+      "planted_chapter": "v2_ch29",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "Lv4/5代价更恐怖 → v3_ch33 色彩视觉 + v3_ch39 全部个人记忆"
+    },
+    {
+      "id": "F065",
+      "description": "灵气浓度全球上升+更多觉醒者",
+      "planted_chapter": "v2_ch30",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "世界观扩展 → v3_ch31/v3_ch38 全球觉醒者出现并在律令中汇聚"
+    },
+    {
+      "id": "F066",
+      "description": "俄方'冬眠者'协议（战术核弹）",
+      "planted_chapter": "v2_ch30",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "地缘炸弹 → v3_ch36 被伊万诺娃拆除，协议被公开引发国际地震"
+    },
+    {
+      "id": "F067",
+      "description": "阿里'在忘记自己前结束战争'誓言",
+      "planted_chapter": "v2_ch30",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "终极戏剧悬念 → v3_ch39 他没有做到在忘记前结束战争，而是用忘记来结束战争"
+    },
+    {
+      "id": "F068",
+      "description": "伊万诺娃忠诚转向",
+      "planted_chapter": "v2_ch30",
+      "planned_payoff_chapter": "v3",
+      "status": "resolved",
+      "notes": "终极选择 → v3_ch36 伊万诺娃选择了阿里一方，公开俄方核弹"
+    }
+  ],
+  "items": [
+    {
+      "id": "I001",
+      "name": "阿里的收音机",
+      "description": "老旧的手动调频收音机，第一章中阿里正在修理",
+      "current_owner": "阿里",
+      "location": "德黑兰南城屋顶（已毁于空袭）",
+      "significance": "灵气首次征兆的触发物",
+      "first_appearance": "v1_ch01"
+    },
+    {
+      "id": "I002",
+      "name": "量子灵气探测器",
+      "description": "中方昆仑实验室研发，可捕捉灵气的量子指纹",
+      "current_owner": "中方联络队/阿里营地",
+      "location": "西部山区洞穴",
+      "significance": "灵能通信网络核心设备",
+      "first_appearance": "v2_ch20"
+    },
+    {
+      "id": "I003",
+      "name": "伊万诺娃的银色注射液",
+      "description": "苏联极光计划最后的实验药剂",
+      "current_owner": "伊万诺娃",
+      "location": "随身携带",
+      "significance": "紧急情况下的最后手段，效果未知",
+      "first_appearance": "v2_ch16"
+    }
+  ],
+  "character_states": [
+    {
+      "name": "阿里",
+      "power_level": "Lv0（律令后灵气能力归零）",
+      "current_location": "伊朗西部新定居点",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）",
+      "notes": "失去全部个人记忆，虹膜恢复棕色"
+    },
+    {
+      "name": "阿里的父亲",
+      "power_level": "无",
+      "current_location": "西部山区难民营",
+      "alive": "待定（第11章误炸后状态需在创作时确认）",
+      "last_updated_chapter": "v1_ch11（规划）"
+    },
+    {
+      "name": "法蒂玛（阿里妹妹）",
+      "power_level": "无",
+      "current_location": "伊朗西部新定居点（守护阿里）",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）"
+    },
+    {
+      "name": "伊玛目·哈桑",
+      "power_level": "无",
+      "current_location": "难民营清真寺",
+      "alive": false,
+      "last_updated_chapter": "v1_ch11（规划：确认死于误炸）"
+    },
+    {
+      "name": "萨拉（女医生）",
+      "power_level": "无",
+      "current_location": "伊朗西部新定居点（守护阿里）",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）"
+    },
+    {
+      "name": "Stone（联军指挥官）",
+      "power_level": "无",
+      "current_location": "华盛顿（被解除职务）",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）"
+    },
+    {
+      "name": "谢尔盖（俄方情报官）",
+      "power_level": "无",
+      "current_location": "莫斯科",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）"
+    },
+    {
+      "name": "陈渊（中方协调员）",
+      "power_level": "无",
+      "current_location": "北京",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）"
+    },
+    {
+      "name": "卡里姆（前革命卫队中士）",
+      "power_level": "无→被灵气残留觉醒Lv1微弱",
+      "current_location": "西部山区洞穴",
+      "alive": true,
+      "last_updated_chapter": "v2_ch30（规划）"
+    },
+    {
+      "name": "伊万诺娃（俄方·极光计划幸存者）",
+      "power_level": "微弱感知延伸（苏联实验产物）",
+      "current_location": "德黑兰医院",
+      "alive": true,
+      "last_updated_chapter": "v3_ch40（规划）",
+      "notes": "左眼永久失明，银色注射液已使用"
+    },
+    {
+      "name": "丝路（中方联络队队长）",
+      "power_level": "无",
+      "current_location": "伊朗境内",
+      "alive": true,
+      "last_updated_chapter": "v2_ch24（规划）"
+    },
+    {
+      "name": "祝融（昆仑实验室物理学家）",
+      "power_level": "无",
+      "current_location": "新疆昆仑实验室",
+      "alive": true,
+      "last_updated_chapter": "v2_ch20（规划）"
+    }
+  ],
+  "world_facts": [
+    {
+      "category": "军事",
+      "fact": "铁拳行动第一阶段：Stuxnet 3.0瘫痪伊朗全部电子基础设施",
+      "established_in_chapter": "v1_ch02",
+      "notes": "战争起点"
+    },
+    {
+      "category": "军事",
+      "fact": "伊朗S-300防空系统被电子战完全压制，未能发射一枚导弹",
+      "established_in_chapter": "v1_ch04",
+      "notes": "技术代差的核心体现"
+    },
+    {
+      "category": "军事",
+      "fact": "联军取得绝对制空权，第一阶段零损失",
+      "established_in_chapter": "v1_ch04",
+      "notes": ""
+    },
+    {
+      "category": "地缘",
+      "fact": "俄方因自身补给问题和美方电子遮断，无法有效支援伊朗",
+      "established_in_chapter": "v1_ch05",
+      "notes": ""
+    },
+    {
+      "category": "地缘",
+      "fact": "中方常规援助通道（空中运输）被联军封锁",
+      "established_in_chapter": "v1_ch08",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "灵气觉醒事件被美/俄/中三方独立检测到",
+      "established_in_chapter": "v1_ch12",
+      "notes": "全球性事件"
+    },
+    {
+      "category": "灵气",
+      "fact": "灵气可通过皮肤接触传导，暂时强化他人感知和体能",
+      "established_in_chapter": "v2_ch17",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "灵气使用的'代价'：以个人记忆/感官换取能力升级，不可逆",
+      "established_in_chapter": "v2_ch26",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "Lv3黄沙领域：半径500米内篡改物理常数，屏蔽一切电子设备",
+      "established_in_chapter": "v2_ch28",
+      "notes": ""
+    },
+    {
+      "category": "军事",
+      "fact": "联军Veil Protocol：局部锁定物理常数，有效半径200米，弱点为0.8秒衰减窗口",
+      "established_in_chapter": "v2_ch25",
+      "notes": ""
+    },
+    {
+      "category": "军事",
+      "fact": "联军SPECTER小组：专门调查和对抗灵气的机构",
+      "established_in_chapter": "v2_ch14",
+      "notes": ""
+    },
+    {
+      "category": "地缘",
+      "fact": "中方建立量子灵气通信网络，可绕过联军电子遮断",
+      "established_in_chapter": "v2_ch24",
+      "notes": ""
+    },
+    {
+      "category": "地缘",
+      "fact": "俄方'冬眠者'协议：在伊朗部署战术核弹作为保险",
+      "established_in_chapter": "v2_ch30",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "全球灵气浓度持续上升，更多觉醒者将出现",
+      "established_in_chapter": "v2_ch30",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "Lv5大统一律令：以全部个人记忆为代价，让全人类短暂感知共同意识层",
+      "established_in_chapter": "v3_ch39",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "灵气的终极本质：不是武器而是关系，不是力量而是看见",
+      "established_in_chapter": "v3_ch39",
+      "notes": ""
+    },
+    {
+      "category": "灵气",
+      "fact": "全球灵气网络形成，人类物种级别的觉醒开始",
+      "established_in_chapter": "v3_ch38",
+      "notes": ""
+    },
+    {
+      "category": "军事",
+      "fact": "上帝之杖：钨棒轨道动能武器，第一根摧毁古波斯遗迹，第二根被真言护盾化解",
+      "established_in_chapter": "v3_ch32/v3_ch35",
+      "notes": ""
+    },
+    {
+      "category": "军事",
+      "fact": "等离子蜂群灵气感应模块基于极光计划人体实验研发",
+      "established_in_chapter": "v3_ch34",
+      "notes": ""
+    },
+    {
+      "category": "地缘",
+      "fact": "冬眠者协议被公开后，上帝之杖计划被冻结，战争逐步停火",
+      "established_in_chapter": "v3_ch40",
+      "notes": ""
+    }
+  ]
+}
