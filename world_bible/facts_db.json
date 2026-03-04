@@ -42,8 +42,8 @@
       "description": "Stone副官提到卫星侦测到伊朗境内'异常电磁信号源'，不匹配已知设备",
       "planted_chapter": "v1_ch02",
       "planned_payoff_chapter": "v1_ch05, v1_ch07, v1_ch08, v1_ch12",
-      "status": "planted",
-      "notes": "灵气暗涌的技术征兆，三方交叉验证线"
+      "status": "partially_resolved",
+      "notes": "灵气暗涌的技术征兆，三方交叉验证线。v1_ch05俄方独立检测；v1_ch07联军SIGINT精确追踪定位至清真寺，代号'鬼影'"
     },
     {
       "id": "F006",
@@ -57,9 +57,9 @@
       "id": "F007",
       "description": "F-35飞行员在伊朗西部山区上空遭遇仪表短暂异常",
       "planted_chapter": "v1_ch04",
-      "planned_payoff_chapter": "v2（黄沙领域）",
-      "status": "planted",
-      "notes": "灵气对精密电子设备的微弱干扰"
+      "planned_payoff_chapter": "v1_ch07, v2（黄沙领域）",
+      "status": "partially_resolved",
+      "notes": "灵气对精密电子设备的微弱干扰。v1_ch07巴拉克仪表异常区域与'鬼影'信号源83%地理重叠，交叉验证"
     },
     {
       "id": "F008",
@@ -73,9 +73,9 @@
       "id": "F009",
       "description": "俄方卫星也检测到'非电磁能量信号'，与美方F005相互印证",
       "planted_chapter": "v1_ch05",
-      "planned_payoff_chapter": "v1_ch12",
-      "status": "planted",
-      "notes": "三方交叉验证"
+      "planned_payoff_chapter": "v1_ch07, v1_ch12",
+      "status": "partially_resolved",
+      "notes": "三方交叉验证。v1_ch07兰利截获俄方Liana卫星对同一区域异常密度扫描，确认三方独立指向同一信号源"
     },
     {
       "id": "F010",
